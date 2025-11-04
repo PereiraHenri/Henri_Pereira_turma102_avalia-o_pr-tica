@@ -1,0 +1,10 @@
+body {
+    background-color: aqua;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px;
+}
+
+img{
+    border: 2px solid #9c50ff;
+    border-radius: 10px;
+}
